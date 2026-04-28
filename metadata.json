@@ -1,0 +1,6 @@
+{
+  "name": "MPSS+ AI Motor Part Shop",
+  "description": "Smart JIT inventory system with AI-driven part recognition and predictive restocking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
